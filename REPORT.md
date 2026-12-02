@@ -3,7 +3,7 @@
 Giữ đúng bốn mục dưới đây. Mỗi mục cần ít nhất 80 ký tự văn xuôi. Bảng, tiêu đề và dòng gợi ý không được tính. Thay các dấu `…` ở chỗ cần điền.
 
 Mã số: 2A202603320
-Link fork GitHub: https://github.com/entity-solo/K5-L2B-Lab-DAY18-NguyenTheTung-2A202603320-DomainGap-Augmentation
+Link fork GitHub: https://github.com/entity-solo/K5-L2-DAY18-NguyenTheTung-2A202603320-DomainGapAugmentation
 Nơi train và thiết bị (CPU/GPU): Kaggle, GPU CUDA (device 0)
 
 ## 1. Dữ liệu và rà nhãn
