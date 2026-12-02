@@ -1,0 +1,16 @@
+{
+  "note": "Kết hợp lọc ban ngày với mosaic để xem ghép ảnh còn giúp khi đã giảm lệch miền.",
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 200,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {}
+}

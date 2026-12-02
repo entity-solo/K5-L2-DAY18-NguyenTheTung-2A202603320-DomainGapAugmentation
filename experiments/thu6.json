@@ -1,0 +1,15 @@
+{
+  "note": "Chỉ lấy ảnh mô phỏng ban ngày (night=0) cùng fliplr, giảm lệch ánh sáng so với ảnh thật.",
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 200,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {}
+}

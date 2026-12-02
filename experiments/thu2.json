@@ -1,0 +1,12 @@
+{
+  "note": "Giảm còn 100 ảnh mô phỏng, giữ nguyên các mục khác, để đo ảnh hưởng của số lượng synthetic.",
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {}
+}

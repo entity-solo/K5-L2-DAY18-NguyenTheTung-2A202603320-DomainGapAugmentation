@@ -1,0 +1,19 @@
+{
+  "note": "Dán thêm car/person cắt từ simulator vào ảnh thật, 2 bản mỗi ảnh, để tăng đa dạng bối cảnh.",
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 2,
+    "paste_car": 4,
+    "paste_person": 2,
+    "apply_to": "real"
+  }
+}
